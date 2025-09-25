@@ -1,0 +1,25 @@
+## Ignore Visual Studio temporary files, build results, and generated files
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio 2019 cache/options
+.vs/
+
+# Rider
+.idea/
+
+# Mac
+.DS_Store
+
+# App settings that might contain secrets
+appsettings.Development.json
+
